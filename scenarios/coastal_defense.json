@@ -1,0 +1,23 @@
+{
+    "name": "Coastal Defense Suppression",
+    "description": "Suppress enemy coastal defense network to enable amphibious landing. Primary objective is to neutralize the integrated air defense system (IADS) and establish air superiority.",
+    "area": {"center": [34.5, 128.2], "radius_km": 50},
+    "mission_objectives": [
+        "Destroy all SAM sites in the AO",
+        "Neutralize coastal radar network",
+        "Achieve air superiority"
+    ],
+    "enemy_forces": [
+        {"type": "SAM_SITE", "count": 3, "mobility": "STATIC"},
+        {"type": "RADAR", "count": 4, "mobility": "STATIC"},
+        {"type": "ARMOR", "count": 2, "mobility": "MOBILE"},
+        {"type": "C2_NODE", "count": 2, "mobility": "STATIC"},
+        {"type": "NAVAL_VESSEL", "count": 2, "mobility": "MOBILE"}
+    ],
+    "friendly_forces": [
+        {"type": "AIRCRAFT", "name": "Strike Package Alpha", "munitions": ["JDAM", "HARM"], "range_km": 300},
+        {"type": "AIRCRAFT", "name": "Strike Package Bravo", "munitions": ["JDAM", "GBU-39"], "range_km": 250},
+        {"type": "MISSILE", "name": "Tomahawk Battery", "munitions": ["Tomahawk"], "range_km": 1600}
+    ],
+    "max_cycles": 10
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Air Interdiction Campaign",
+    "description": "Interdict enemy supply lines and armor columns advancing through a mountain pass. Degrade enemy logistics capacity below operational threshold.",
+    "area": {"center": [36.2, 127.5], "radius_km": 40},
+    "mission_objectives": [
+        "Destroy enemy supply depots",
+        "Interdict armor columns in the pass",
+        "Neutralize enemy C2 nodes"
+    ],
+    "enemy_forces": [
+        {"type": "SUPPLY_DEPOT", "count": 3, "mobility": "STATIC"},
+        {"type": "ARMOR", "count": 4, "mobility": "MOBILE"},
+        {"type": "C2_NODE", "count": 2, "mobility": "STATIC"},
+        {"type": "SAM_SITE", "count": 2, "mobility": "STATIC"},
+        {"type": "INFANTRY", "count": 3, "mobility": "MOBILE"}
+    ],
+    "friendly_forces": [
+        {"type": "AIRCRAFT", "name": "CAS Flight Viper", "munitions": ["Hellfire", "GBU-39"], "range_km": 150},
+        {"type": "AIRCRAFT", "name": "Strike Eagle Lead", "munitions": ["JDAM", "HARM"], "range_km": 400},
+        {"type": "ARTILLERY", "name": "HIMARS Battery", "munitions": ["GMLRS"], "range_km": 80}
+    ],
+    "max_cycles": 8
+}

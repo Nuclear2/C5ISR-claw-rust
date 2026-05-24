@@ -75,7 +75,7 @@ flowchart TD
 ```mermaid
 sequenceDiagram
     participant Main
-    participant Loop as graph::run_loop
+    participant Runner as graph run_loop
     participant Agent
     participant API as Model API
     participant Tools
@@ -83,19 +83,19 @@ sequenceDiagram
     participant UI
 
     Main->>BF: load scenario and create simulation
-    Main->>Loop: initialize C5ISRState
+    Main->>Runner: initialize C5ISRState
     loop each cycle
-        Loop->>Agent: run intelligence node
+        Runner->>Agent: run intelligence node
         Agent->>API: request tool-guided reasoning
         Agent->>Tools: collect synthetic intel
-        Loop->>Agent: run situation node
-        Loop->>Agent: run targeting node
-        Loop->>Agent: run strike planning node
-        Loop->>Agent: run execution node
+        Runner->>Agent: run situation node
+        Runner->>Agent: run targeting node
+        Runner->>Agent: run strike planning node
+        Runner->>Agent: run execution node
         Tools->>BF: execute simulated strike
-        Loop->>Agent: run BDA node
+        Runner->>Agent: run BDA node
         Tools->>BF: generate post-strike assessment
-        Loop->>UI: print dashboard/log update
+        Runner->>UI: print dashboard/log update
     end
 ```
 
